@@ -13,7 +13,7 @@ Gem::Specification.new do |s|
 	s.required_ruby_version = Gem::Requirement.new(">= 3.2")
 	s.summary = 'A JSON wrapper for `whois`'
 	s.add_runtime_dependency('multi_json', '~> 1')
-	s.add_runtime_dependency('whois', '~> 5')
+	s.add_runtime_dependency('whois', '>= 5', '< 7')
 	s.add_runtime_dependency('whois-parser', '~> 2')
 	# whois-parser requires ostruct but does not declare it, and ostruct
 	# is no longer a default gem as of Ruby 4.0.
