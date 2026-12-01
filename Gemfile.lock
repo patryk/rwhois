@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    rwhois (1.4.0)
+    rwhois (1.4.1)
       activesupport (>= 8.1.4.1)
       multi_json (~> 1)
       ostruct
@@ -55,4 +55,4 @@ DEPENDENCIES
   rwhois!
 
 BUNDLED WITH
-   4.1.1
+  4.1.1
