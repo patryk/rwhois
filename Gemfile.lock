@@ -5,7 +5,7 @@ PATH
       activesupport (>= 8.1.4.1)
       multi_json (~> 1)
       ostruct
-      whois (~> 5)
+      whois (>= 5, < 7)
       whois-parser (~> 2)
 
 GEM
@@ -41,7 +41,7 @@ GEM
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
     uri (1.1.2)
-    whois (5.1.1)
+    whois (6.0.3)
     whois-parser (2.0.0)
       activesupport (>= 4)
       whois (>= 4.1.0)
